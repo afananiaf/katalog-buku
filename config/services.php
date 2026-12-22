@@ -35,4 +35,12 @@ return [
         ],
     ],
 
+    'open_library' => [
+        'base_url' => env('OPEN_LIBRARY_BASE_URL', 'https://openlibrary.org'),
+        'timeout' => (int) env('OPEN_LIBRARY_TIMEOUT', 15),
+        'connect_timeout' => (int) env('OPEN_LIBRARY_CONNECT_TIMEOUT', 5),
+        'max_attempts' => (int) env('OPEN_LIBRARY_MAX_ATTEMPTS', 4),
+        'user_agent' => env('OPEN_LIBRARY_USER_AGENT', 'UNUJA-KatalogBuku/1.0 (kontak@example.ac.id)'),
+    ],
+
 ];
